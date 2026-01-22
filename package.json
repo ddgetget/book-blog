@@ -1,0 +1,20 @@
+{
+  "name": "book-blog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vitepress dev docs --port 8000",
+    "docs:build": "vitepress build docs ",
+    "docs:preview": "vitepress preview docs --port 8000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "@vite-pwa/vitepress": "^1.1.0",
+    "vitepress": "2.0.0-alpha.15"
+  }
+}
