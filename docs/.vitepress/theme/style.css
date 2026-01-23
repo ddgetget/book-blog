@@ -1,0 +1,16 @@
+:root {
+  --vp-layout-max-width: 100vw;
+  /* 整个版心 */
+  --vp-content-container-main-width: 100vw;
+  /* 中间内容区 */
+  /* --vp-doc-max-width: 100%; */
+  /* 文章本身 */
+  /* --vp-page-max-width: 100%; */
+  /* --vp-sidebar-width: 10vw; */
+
+  .content-container {
+    /* display: var(--vp-content-containe/r-main); */
+
+    display: var(--vp-container);
+  }
+}
