@@ -1,4 +1,8 @@
 import { defineConfig } from 'vitepress'
+import { sidebar } from './Sidebar.js'
+import { nav } from './Nav.js'
+
+
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -11,46 +15,8 @@ export default defineConfig({
   themeConfig: {
     logo: '/favicon.ico',
     // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'Home', link: '/' },
-      {
-        text: '最近在读', items: [
-          { text: '罗振宇推荐', link: '/luozhenlyu' },
-          {
-            text: '狼图腾2', items: [
-              { text: '狼图腾', link: '/recent' },
-              { text: '狼图腾2', link: '/recent1' }]
-          }, {
-            text: '其他', items: [
-              { text: '其他1', link: '/recent2' },
-              { text: '其他2', link: '/recent3' }]
-          }
-        ]
-      },
-    ],
-
-    sidebar: {
-      "/recent": [
-        {
-          text: '最近',
-          items: [
-            { text: '狼图腾', link: '/recent/bxEYR1zAbZMmVzK4p1oxl67XeNaB83Olnow92GJERgryYQdDnqjkPLvO5eOZ8Nqr' },
-            { text: '狼图腾2', link: '/recent/bxEYR1zAbZMmVzK4p1oxl67XeNaB83Olnow92GJERgryYQdDnqjkPLvO5eOZ8Nqr' },
-          ]
-        },
-
-      ],
-      "/luozhenlyu": [
-        {
-          text: '罗振宇推荐',
-          items: [
-            { text: '狼图腾', link: '/luozhenlyu/bxEYR1zAbZMmVzK4p1oxl67XeNaB83Olnow92GJERgryYQdDnqjkPLvO5eOZ8Nqr' },
-            { text: '狼图腾2', link: '/luozhenlyu/bxEYR1zAbZMmVzK4p1oxl67XeNaB83Olnow92GJERgryYQdDnqjkPLvO5eOZ8Nqr' },
-          ]
-        },
-      ],
-    }
-    ,
+    nav,
+    sidebar,
     socialLinks: [
       { icon: 'github', link: 'https://github.com/vuejs/vitepress' },
       { icon: 'github', link: 'https://github.com/you' },
