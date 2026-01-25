@@ -38,8 +38,8 @@ export const sidebar = {
     '/hundun/ArtsSciences/index': [
         { text: '首页index', link: '/hundun/ArtsSciences/index.md' },
         { text: '01古希腊科学的人文起源', link: '/hundun/ArtsSciences/01.md' },
-        { text: '01', link: '/hundun/ArtsSciences/01.md' },
-        { text: '01', link: '/hundun/ArtsSciences/01.md' },
-
+        { text: '02现代科学的基督教起源', link: '/hundun/ArtsSciences/02.md' },
+        { text: '03古典宇宙观', link: '/hundun/ArtsSciences/03.md' },
+        { text: '04 牛顿机械论', link: '/hundun/ArtsSciences/04.md' },
     ]
 }
